@@ -15,9 +15,19 @@ output = 1
 input = -10
 output = number can not be negative
 """
-
-
 class Solution:
-
+    
     def find_tailing_zeroes(self, number: int) -> int | str:
+        if number<0 :
+            print("number can not be negative")
+            return
+        count=0
+        divisor=5
+        while number >= divisor:
+            count += number // divisor
+            divisor *= 5
+        print(count)
+            
         pass
+s=Solution()
+s.find_tailing_zeroes(100)
